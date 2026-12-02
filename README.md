@@ -55,15 +55,6 @@ Mobile Application for Courts Facility Management
 - MapBox Integration
 - Event Management & Facility Booking
 
-### 💼 HR Management System
-Enterprise web application for managing 500+ foreign worker records, passport tracking, and permit monitoring.
-
-### 🚪 Door Access Management System
-Employee access monitoring system to improve workplace security.
-
-### 🌐 TVPSS Management System
-Spring Boot-based platform for managing student-submitted videos and innovation projects.
-
 ---
 
 ## 📫 Connect With Me
